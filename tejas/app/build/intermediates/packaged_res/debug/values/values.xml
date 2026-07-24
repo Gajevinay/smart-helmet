@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="dark_grey">#1A1A1A</color>
+    <color name="ic_launcher_background">#FF000000</color>
+    <color name="light_grey">#888888</color>
+    <color name="neon_blue">#00E5FF</color>
+    <color name="neon_green">#AEEA00</color>
+    <color name="neon_yellow">#FFD600</color>
+    <color name="red">#FF0000</color>
+    <color name="transparent_black">#AA000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <dimen name="dialog_margin">24dp</dimen>
+    <string name="app_name">Smart Helmet</string>
+</resources>

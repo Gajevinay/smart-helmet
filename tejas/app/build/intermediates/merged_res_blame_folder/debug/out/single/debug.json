@@ -1,0 +1,74 @@
+[
+    {
+        "merged": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-merged_res-33:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-main-35:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-merged_res-33:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-main-35:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-merged_res-33:\\mipmap_ic_launcher.xml.flat",
+        "source": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-main-35:\\mipmap\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-merged_res-33:\\drawable_circle_indicator.xml.flat",
+        "source": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-main-35:\\drawable\\circle_indicator.xml"
+    },
+    {
+        "merged": "com.smarthelmet.app-merged_res-33:/layout_activity_main.xml.flat",
+        "source": "com.smarthelmet.app-main-35:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-merged_res-33:\\mipmap_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-main-35:\\mipmap\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-merged_res-33:\\drawable_ic_check.xml.flat",
+        "source": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-main-35:\\drawable\\ic_check.xml"
+    },
+    {
+        "merged": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-merged_res-33:\\drawable_rounded_border.xml.flat",
+        "source": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-main-35:\\drawable\\rounded_border.xml"
+    },
+    {
+        "merged": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-merged_res-33:\\drawable_ic_warning.xml.flat",
+        "source": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-main-35:\\drawable\\ic_warning.xml"
+    },
+    {
+        "merged": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-merged_res-33:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-main-35:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-merged_res-33:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-main-35:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-merged_res-33:\\drawable_ic_helmet.xml.flat",
+        "source": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-main-35:\\drawable\\ic_helmet.xml"
+    },
+    {
+        "merged": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-merged_res-33:\\drawable_ic_expand_less.xml.flat",
+        "source": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-main-35:\\drawable\\ic_expand_less.xml"
+    },
+    {
+        "merged": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-merged_res-33:\\layout_alcohol_warning_overlay.xml.flat",
+        "source": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-main-35:\\layout\\alcohol_warning_overlay.xml"
+    },
+    {
+        "merged": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-merged_res-33:\\layout_crash_alert_overlay.xml.flat",
+        "source": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-main-35:\\layout\\crash_alert_overlay.xml"
+    },
+    {
+        "merged": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-merged_res-33:\\drawable_ic_expand_more.xml.flat",
+        "source": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-main-35:\\drawable\\ic_expand_more.xml"
+    },
+    {
+        "merged": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-merged_res-33:\\layout_rash_riding_warning_overlay.xml.flat",
+        "source": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-main-35:\\layout\\rash_riding_warning_overlay.xml"
+    },
+    {
+        "merged": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-merged_res-33:\\anim_breath.xml.flat",
+        "source": "C:\\Users\\karthik\\.gradle\\daemon\\8.5\\com.smarthelmet.app-main-35:\\anim\\breath.xml"
+    }
+]
